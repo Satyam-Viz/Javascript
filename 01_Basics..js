@@ -1,4 +1,11 @@
-// //First Javascript File in which we talk about 
+let a = 10 //Can be Changed can be access globally
+const b = 20 //Cannot be Changed can be access globally
+
+console.log(a, b)
+var Sum = a + b //It can be changed but have a specific scope and can be access globally     
+console.log(Sum)
+console.table([typeof(a), typeof(b), typeof(Sum)]) 
+
 
 // //Declaration of constant
 // const accountId = 1234
@@ -18,11 +25,3 @@
 
 // //Prints a table in which Datatype for is Written
 // console.table([typeof(accountId), typeof(accountName), typeof(accountPassword), typeof(account), typeof(n), typeof(m)])
-
-let a = 10 //Can be Changed
-const b = 20 //Cannot be Changed
-
-console.log(a, b)
-var Sum = a + b
-console.log(Sum)
-console.table([typeof(a), typeof(b), typeof(Sum)])
