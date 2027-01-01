@@ -3,6 +3,8 @@ let myArray = [1, 2, 3, 4, 5]
 let newArray = Array(11, 22, 33, 44)
 // console.log(newArray)
 
+console.log(typeof myArray)
+console.log(typeof newArray)
 newArray.push(55)
 // newArray.pop()
 // console.log(newArray)

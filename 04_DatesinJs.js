@@ -21,4 +21,4 @@ const dayName = newDate.toLocaleString('default', {
     weekday: "narrow",  
 })
 
-console.log(dayName.toLocaleString())
+// console.log(dayName.toLocaleString())
